@@ -34,6 +34,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0344-reverse-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0344-reverse-string) |
 | [0012-integer-to-roman](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0012-integer-to-roman) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1768-merge-strings-alternately](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1768-merge-strings-alternately) |
 ## Stack
 |  |
 | ------- |
@@ -82,6 +83,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0086-partition-list) |
 | [0349-intersection-of-two-arrays](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0349-intersection-of-two-arrays) |
+| [1768-merge-strings-alternately](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1768-merge-strings-alternately) |
 ## Binary Search
 |  |
 | ------- |

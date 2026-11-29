@@ -35,6 +35,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0012-integer-to-roman](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0012-integer-to-roman) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1768-merge-strings-alternately](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1768-merge-strings-alternately) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Stack
 |  |
 | ------- |
@@ -128,6 +129,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0009-palindrome-number](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0012-integer-to-roman) |
 | [3360-stone-removal-game](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3360-stone-removal-game) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -188,6 +190,14 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
 
 

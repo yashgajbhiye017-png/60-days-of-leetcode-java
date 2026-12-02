@@ -67,6 +67,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [0605-can-place-flowers](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0605-can-place-flowers) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -178,6 +179,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [0605-can-place-flowers](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0605-can-place-flowers) |
 ## Counting Sort
 |  |
 | ------- |

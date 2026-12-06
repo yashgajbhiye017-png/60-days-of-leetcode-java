@@ -71,6 +71,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [0605-can-place-flowers](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0605-can-place-flowers) |
+| [0334-increasing-triplet-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0334-increasing-triplet-subsequence) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -187,6 +188,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [0605-can-place-flowers](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0605-can-place-flowers) |
+| [0334-increasing-triplet-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0334-increasing-triplet-subsequence) |
 ## Counting Sort
 |  |
 | ------- |
@@ -208,6 +210,10 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1071-greatest-common-divisor-of-strings) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
 
 

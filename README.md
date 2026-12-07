@@ -73,6 +73,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [0605-can-place-flowers](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0605-can-place-flowers) |
 | [0334-increasing-triplet-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0334-increasing-triplet-subsequence) |
+| [0283-move-zeroes](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -97,6 +98,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0151-reverse-words-in-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0151-reverse-words-in-a-string) |
 | [0392-is-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0443-string-compression) |
+| [0283-move-zeroes](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
 | ------- |

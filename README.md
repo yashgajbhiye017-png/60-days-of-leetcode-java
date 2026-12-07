@@ -39,6 +39,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0345-reverse-vowels-of-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0345-reverse-vowels-of-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0151-reverse-words-in-a-string) |
 | [0392-is-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0443-string-compression) |
 ## Stack
 |  |
 | ------- |
@@ -95,6 +96,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0345-reverse-vowels-of-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0345-reverse-vowels-of-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0151-reverse-words-in-a-string) |
 | [0392-is-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0443-string-compression) |
 ## Binary Search
 |  |
 | ------- |

@@ -75,6 +75,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0334-increasing-triplet-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0334-increasing-triplet-subsequence) |
 | [0283-move-zeroes](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0283-move-zeroes) |
 | [0011-container-with-most-water](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0011-container-with-most-water) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -101,6 +102,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0443-string-compression](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0443-string-compression) |
 | [0283-move-zeroes](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0283-move-zeroes) |
 | [0011-container-with-most-water](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0011-container-with-most-water) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Binary Search
 |  |
 | ------- |
@@ -121,6 +123,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0561-array-partition](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0561-array-partition) |
 | [0349-intersection-of-two-arrays](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0349-intersection-of-two-arrays) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -135,6 +138,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0012-integer-to-roman](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0012-integer-to-roman) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0349-intersection-of-two-arrays](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0349-intersection-of-two-arrays) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Math
 |  |
 | ------- |

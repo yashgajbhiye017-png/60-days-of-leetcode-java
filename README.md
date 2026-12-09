@@ -40,6 +40,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0151-reverse-words-in-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0151-reverse-words-in-a-string) |
 | [0392-is-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0443-string-compression) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Stack
 |  |
 | ------- |
@@ -189,6 +190,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0643-maximum-average-subarray-i) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Greedy
 |  |
 | ------- |

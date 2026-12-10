@@ -77,6 +77,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0283-move-zeroes](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0283-move-zeroes) |
 | [0011-container-with-most-water](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0011-container-with-most-water) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1004-max-consecutive-ones-iii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1004-max-consecutive-ones-iii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -112,6 +113,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0268-missing-number](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0704-binary-search) |
 | [0349-intersection-of-two-arrays](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0349-intersection-of-two-arrays) |
+| [1004-max-consecutive-ones-iii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1004-max-consecutive-ones-iii) |
 ## Interactive
 |  |
 | ------- |
@@ -130,6 +132,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | ------- |
 | [0724-find-pivot-index](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0724-find-pivot-index) |
 | [0238-product-of-array-except-self](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0238-product-of-array-except-self) |
+| [1004-max-consecutive-ones-iii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1004-max-consecutive-ones-iii) |
 ## Hash Table
 |  |
 | ------- |
@@ -191,6 +194,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0643-maximum-average-subarray-i](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0643-maximum-average-subarray-i) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1004-max-consecutive-ones-iii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1004-max-consecutive-ones-iii) |
 ## Greedy
 |  |
 | ------- |

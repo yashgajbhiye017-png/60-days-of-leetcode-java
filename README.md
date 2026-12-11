@@ -78,6 +78,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0011-container-with-most-water](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0011-container-with-most-water) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1004-max-consecutive-ones-iii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1004-max-consecutive-ones-iii) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -85,6 +86,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [0392-is-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0392-is-subsequence) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -195,6 +197,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0003-longest-substring-without-repeating-characters](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1004-max-consecutive-ones-iii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1004-max-consecutive-ones-iii) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Greedy
 |  |
 | ------- |

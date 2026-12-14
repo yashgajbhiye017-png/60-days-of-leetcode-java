@@ -81,6 +81,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1732-find-the-highest-altitude](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1732-find-the-highest-altitude) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2215-find-the-difference-of-two-arrays) |
+| [1207-unique-number-of-occurrences](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1207-unique-number-of-occurrences) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -149,6 +150,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0349-intersection-of-two-arrays](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0349-intersection-of-two-arrays) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2215-find-the-difference-of-two-arrays) |
+| [1207-unique-number-of-occurrences](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1207-unique-number-of-occurrences) |
 ## Math
 |  |
 | ------- |

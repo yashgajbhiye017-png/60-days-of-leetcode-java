@@ -41,6 +41,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0392-is-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0443-string-compression) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1657-determine-if-two-strings-are-close](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1657-determine-if-two-strings-are-close) |
 ## Stack
 |  |
 | ------- |
@@ -132,6 +133,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0349-intersection-of-two-arrays](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0349-intersection-of-two-arrays) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1657-determine-if-two-strings-are-close](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1657-determine-if-two-strings-are-close) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -151,6 +153,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [1679-max-number-of-k-sum-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2215-find-the-difference-of-two-arrays) |
 | [1207-unique-number-of-occurrences](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1207-unique-number-of-occurrences) |
+| [1657-determine-if-two-strings-are-close](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1657-determine-if-two-strings-are-close) |
 ## Math
 |  |
 | ------- |
@@ -219,6 +222,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0561-array-partition) |
+| [1657-determine-if-two-strings-are-close](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1657-determine-if-two-strings-are-close) |
 ## Simulation
 |  |
 | ------- |

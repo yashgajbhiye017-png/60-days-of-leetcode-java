@@ -42,10 +42,12 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0443-string-compression](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0443-string-compression) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1657-determine-if-two-strings-are-close](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1657-determine-if-two-strings-are-close) |
+| [2390-removing-stars-from-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0020-valid-parentheses) |
+| [2390-removing-stars-from-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -232,6 +234,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [1929-concatenation-of-array](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1929-concatenation-of-array) |
 | [3360-stone-removal-game](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3360-stone-removal-game) |
 | [2352-equal-row-and-column-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2352-equal-row-and-column-pairs) |
+| [2390-removing-stars-from-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2390-removing-stars-from-a-string) |
 ## Heap (Priority Queue)
 |  |
 | ------- |

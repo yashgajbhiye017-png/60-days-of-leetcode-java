@@ -48,6 +48,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | ------- |
 | [0020-valid-parentheses](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0020-valid-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2390-removing-stars-from-a-string) |
+| [0735-asteroid-collision](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0735-asteroid-collision) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -86,6 +87,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [2215-find-the-difference-of-two-arrays](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2215-find-the-difference-of-two-arrays) |
 | [1207-unique-number-of-occurrences](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1207-unique-number-of-occurrences) |
 | [2352-equal-row-and-column-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2352-equal-row-and-column-pairs) |
+| [0735-asteroid-collision](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0735-asteroid-collision) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -235,6 +237,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [3360-stone-removal-game](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3360-stone-removal-game) |
 | [2352-equal-row-and-column-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2390-removing-stars-from-a-string) |
+| [0735-asteroid-collision](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0735-asteroid-collision) |
 ## Heap (Priority Queue)
 |  |
 | ------- |

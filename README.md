@@ -43,12 +43,14 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1657-determine-if-two-strings-are-close](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1657-determine-if-two-strings-are-close) |
 | [2390-removing-stars-from-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2390-removing-stars-from-a-string) |
+| [0394-decode-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0394-decode-string) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0020-valid-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2390-removing-stars-from-a-string) |
 | [0735-asteroid-collision](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0735-asteroid-collision) |
+| [0394-decode-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0394-decode-string) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -201,6 +203,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0021-merge-two-sorted-lists](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0021-merge-two-sorted-lists) |
 | [0002-add-two-numbers](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0024-swap-nodes-in-pairs) |
+| [0394-decode-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0394-decode-string) |
 ## Matrix
 |  |
 | ------- |

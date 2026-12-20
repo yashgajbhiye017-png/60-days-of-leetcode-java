@@ -257,6 +257,18 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0334-increasing-triplet-subsequence) |
+## Design
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0933-number-of-recent-calls) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
 
 

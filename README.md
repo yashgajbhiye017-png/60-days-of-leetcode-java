@@ -44,6 +44,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [1657-determine-if-two-strings-are-close](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1657-determine-if-two-strings-are-close) |
 | [2390-removing-stars-from-a-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2390-removing-stars-from-a-string) |
 | [0394-decode-string](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0394-decode-string) |
+| [0649-dota2-senate](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0649-dota2-senate) |
 ## Stack
 |  |
 | ------- |
@@ -228,6 +229,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0605-can-place-flowers](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0605-can-place-flowers) |
 | [0334-increasing-triplet-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0334-increasing-triplet-subsequence) |
 | [0011-container-with-most-water](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0011-container-with-most-water) |
+| [0649-dota2-senate](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0649-dota2-senate) |
 ## Counting Sort
 |  |
 | ------- |
@@ -265,6 +267,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0933-number-of-recent-calls) |
+| [0649-dota2-senate](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0649-dota2-senate) |
 ## Data Stream
 |  |
 | ------- |

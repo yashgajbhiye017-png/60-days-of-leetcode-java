@@ -119,6 +119,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0283-move-zeroes](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0283-move-zeroes) |
 | [0011-container-with-most-water](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0011-container-with-most-water) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Binary Search
 |  |
 | ------- |
@@ -193,6 +194,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0237-delete-node-in-a-linked-list](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0237-delete-node-in-a-linked-list) |
 | [0086-partition-list](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0086-partition-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |

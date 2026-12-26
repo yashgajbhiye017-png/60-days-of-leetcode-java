@@ -278,10 +278,12 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0872-leaf-similar-trees) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0872-leaf-similar-trees) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -290,6 +292,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0872-leaf-similar-trees) |
 <!---LeetCode Topics End-->
 
 

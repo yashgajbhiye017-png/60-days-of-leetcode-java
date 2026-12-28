@@ -99,6 +99,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [0392-is-subsequence](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0392-is-subsequence) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Two Pointers
 |  |
 | ------- |
@@ -281,6 +282,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0872-leaf-similar-trees](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0872-leaf-similar-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [0437-path-sum-iii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0437-path-sum-iii) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -288,6 +290,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0872-leaf-similar-trees](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0872-leaf-similar-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [0437-path-sum-iii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0437-path-sum-iii) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -300,6 +303,11 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0872-leaf-similar-trees](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0872-leaf-similar-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [0437-path-sum-iii](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0437-path-sum-iii) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 <!---LeetCode Topics End-->
 
 

@@ -286,6 +286,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0199-binary-tree-right-side-view) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -315,6 +316,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0199-binary-tree-right-side-view) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0700-search-in-a-binary-search-tree) |
 ## DP on Trees
 |  |
 | ------- |
@@ -327,6 +329,10 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
 
 

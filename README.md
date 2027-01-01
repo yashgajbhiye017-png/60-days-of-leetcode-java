@@ -287,6 +287,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0199-binary-tree-right-side-view](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0199-binary-tree-right-side-view) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0700-search-in-a-binary-search-tree) |
+| [0450-delete-node-in-a-bst](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0450-delete-node-in-a-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -317,6 +318,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0199-binary-tree-right-side-view](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0199-binary-tree-right-side-view) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0700-search-in-a-binary-search-tree) |
+| [0450-delete-node-in-a-bst](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0450-delete-node-in-a-bst) |
 ## DP on Trees
 |  |
 | ------- |
@@ -333,6 +335,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0700-search-in-a-binary-search-tree) |
+| [0450-delete-node-in-a-bst](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0450-delete-node-in-a-bst) |
 <!---LeetCode Topics End-->
 
 

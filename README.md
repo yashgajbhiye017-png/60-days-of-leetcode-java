@@ -299,6 +299,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0199-binary-tree-right-side-view) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [0841-keys-and-rooms](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0841-keys-and-rooms) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -306,6 +307,7 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | [1448-count-good-nodes-in-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0199-binary-tree-right-side-view) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [0841-keys-and-rooms](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0841-keys-and-rooms) |
 ## Binary Tree
 |  |
 | ------- |
@@ -336,6 +338,10 @@ Solve at least one problem daily, document my learning, and stay consistent for 
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0700-search-in-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0450-delete-node-in-a-bst) |
+## Graph Theory
+|  |
+| ------- |
+| [0841-keys-and-rooms](https://github.com/yashgajbhiye017-png/60-days-of-leetcode-java/tree/master/0841-keys-and-rooms) |
 <!---LeetCode Topics End-->
 
 
